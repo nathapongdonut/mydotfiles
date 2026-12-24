@@ -16,10 +16,10 @@ shell-integration-features = sudo
 config-file = ?config.local
 
 # No server-side decorations: borderless window, top bar included.
-window-decoration = false
+# window-decoration = false
 
 # Frosted-glass shell: translucent window + blurred wallpaper behind it.
-background-opacity = 0.8
+background-opacity = 0.5
 background-blur = 20
 
 # Full glass: terminal apps (nvim/tmux) go translucent too — readability tradeoff accepted.
