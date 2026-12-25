@@ -33,12 +33,14 @@ refresh_ghostty_themes
 [[ "$(cat "$HOME/.config/ghostty/themes/mizuki")" == "user hand-placed theme" ]] || fail "regular file content changed"
 pass "reinstall preserves regular file not in repo"
 
-# 2. Stale symlink IS cleared so stow can link fresh (clean install path).
+# 2. Stale symlinks for mizuki and mizuki-light ARE cleared so stow can link fresh.
 rm -f "$HOME/.config/ghostty/themes/mizuki"
 ln -s /nonexistent-old-target "$HOME/.config/ghostty/themes/mizuki"
+ln -s /nonexistent-old-target "$HOME/.config/ghostty/themes/mizuki-light"
 refresh_ghostty_themes
-[[ ! -e "$HOME/.config/ghostty/themes/mizuki" && ! -L "$HOME/.config/ghostty/themes/mizuki" ]] || fail "stale symlink was not cleared"
-pass "stale symlink cleared for stow"
+[[ ! -e "$HOME/.config/ghostty/themes/mizuki" && ! -L "$HOME/.config/ghostty/themes/mizuki" ]] || fail "stale mizuki symlink was not cleared"
+[[ ! -e "$HOME/.config/ghostty/themes/mizuki-light" && ! -L "$HOME/.config/ghostty/themes/mizuki-light" ]] || fail "stale mizuki-light symlink was not cleared"
+pass "stale symlinks cleared for stow"
 
 # 3. Unrelated old configs survive reinstall.
 echo "old stuff" > "$HOME/.config/ghostty/themes/my-old-theme"

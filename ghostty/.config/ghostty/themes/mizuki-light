@@ -1,0 +1,33 @@
+# Mizuki Light theme — Akiyama Mizuki palette on Pale Lace.
+# Path: ghostty/.config/ghostty/themes/mizuki-light (Stow target: ~/.config/ghostty/themes/mizuki-light)
+# Anchors: Pale Lace #FAF3F7, Deep Niigo Ink #2A1F2D, Deep Ribbon #8E3B5C,
+# Berry Rose #B03A6B (deepened Hair Pink), Uniform Gray #6C6378.
+# High-contrast light variant tuned to stay crisp under frosted-glass opacity/blur.
+
+background = #FAF3F7
+foreground = #2A1F2D
+
+cursor-color = #8E3B5C
+cursor-text = #FAF3F7
+
+selection-background = #E8C4D8
+selection-foreground = #2A1F2D
+
+split-divider-color = #DFCDD9
+
+palette = 0=#3D3242
+palette = 1=#C23552
+palette = 2=#2F7A4D
+palette = 3=#9E6B1E
+palette = 4=#3A6496
+palette = 5=#8E3B5C
+palette = 6=#2E748A
+palette = 7=#6C6378
+palette = 8=#82788E
+palette = 9=#D44564
+palette = 10=#3B8E5C
+palette = 11=#B07A28
+palette = 12=#4B78AD
+palette = 13=#B03A6B
+palette = 14=#3B88A0
+palette = 15=#2A1F2D

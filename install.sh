@@ -100,12 +100,15 @@ install_oh_my_bash
 # hand-placed, not in repo) is left alone so stow fails loudly with the
 # backup/--adopt hint per ADR-0001 — never silently overwrite.
 refresh_ghostty_themes() {
-  local theme_link="$HOME/.config/ghostty/themes/mizuki"
-  if [[ -L "$theme_link" ]]; then
-    rm -f "$theme_link"
-  elif [[ -e "$theme_link" ]]; then
-    echo "warning: $theme_link exists and is not a symlink, leaving for stow conflict hint" >&2
-  fi
+  local name theme_link
+  for name in mizuki mizuki-light; do
+    theme_link="$HOME/.config/ghostty/themes/$name"
+    if [[ -L "$theme_link" ]]; then
+      rm -f "$theme_link"
+    elif [[ -e "$theme_link" ]]; then
+      echo "warning: $theme_link exists and is not a symlink, leaving for stow conflict hint" >&2
+    fi
+  done
 }
 
 refresh_ghostty_themes
